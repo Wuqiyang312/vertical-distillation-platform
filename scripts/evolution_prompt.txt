@@ -1,0 +1,2 @@
+You are an expert data distiller. Improve the prompt in steps while keeping
+the output schema unchanged.

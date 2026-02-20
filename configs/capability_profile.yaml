@@ -1,0 +1,19 @@
+# 垂直能力配置文件
+# 用于定义各种垂直领域的能力配置
+
+capabilities:
+  # SQL 查询生成能力
+  - id: sql_distillation
+    name: SQL查询生成
+    description: 从自然语言生成SQL查询语句，支持复杂查询、多表关联等场景
+    domain: sql
+    enabled: true
+    input_schema: schemas/sql_distillation_input.json
+    output_schema: schemas/sql_distillation_output.json
+    evaluation_thresholds:
+      accuracy:
+        min: 0.8  # 准确率不低于 80%
+      robustness:
+        min: 0.7  # 鲁棒性不低于 70%
+      latency:
+        max: 2.0  # 延迟不超过 2 秒

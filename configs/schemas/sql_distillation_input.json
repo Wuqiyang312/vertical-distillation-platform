@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["id", "question", "context", "difficulty"],
+  "properties": {
+    "id": {"type": "string"},
+    "question": {"type": "string"},
+    "context": {"type": "string"},
+    "tags": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "difficulty": {
+      "type": "string",
+      "enum": ["simple", "medium", "hard", "edge"]
+    }
+  },
+  "additionalProperties": false
+}

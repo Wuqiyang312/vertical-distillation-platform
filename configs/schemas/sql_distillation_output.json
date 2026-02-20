@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["problem", "chain_of_thought", "solution", "difficulty"],
+  "properties": {
+    "problem": {"type": "string"},
+    "chain_of_thought": {"type": "string"},
+    "solution": {"type": "string"},
+    "difficulty": {
+      "type": "string",
+      "enum": ["simple", "medium", "hard", "edge"]
+    },
+    "metadata": {"type": "object"},
+    "quality_score": {"type": "number"}
+  },
+  "additionalProperties": false
+}
